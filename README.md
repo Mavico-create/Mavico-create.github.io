@@ -9,7 +9,7 @@ A modern personal portfolio showcasing my software engineering projects and tech
 - Tailwind CSS
 
 ## Live Website
-[Check out my live portfolio here!](YOUR_VERCEL_LINK_HERE)
+[Check out my live portfolio here!](https://mavico-create-github-io.vercel.app/)
 
 ## Running Locally
 If you want to run this project on your own machine:
